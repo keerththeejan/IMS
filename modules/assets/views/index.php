@@ -214,7 +214,7 @@ function deleteAsset(id) {
 }
 
 function openQRScanner() {
-    window.location.href = '<?php echo BASE_URL; ?>qrcode#scan';
+    window.location.href = '<?php echo BASE_URL; ?>scanner';
 }
 
 // Initialize DataTable

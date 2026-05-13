@@ -429,6 +429,8 @@ $user = Session::getUser();
                 
                 <li><a href="<?php echo BASE_URL; ?>qrcode" class="<?php echo ($module === 'qrcode') ? 'active' : ''; ?>"><i class="fas fa-qrcode"></i> <span>QR Codes</span></a></li>
                 
+                <li><a href="<?php echo BASE_URL; ?>scanner" class="<?php echo ($module === 'scanner') ? 'active' : ''; ?>"><i class="fas fa-camera"></i> <span>Scanner</span></a></li>
+                
                 <li><a href="<?php echo BASE_URL; ?>movements" class="<?php echo ($module === 'movements') ? 'active' : ''; ?>"><i class="fas fa-exchange-alt"></i> <span>Movements</span></a></li>
                 
                 <li><a href="<?php echo BASE_URL; ?>survey" class="<?php echo ($module === 'survey') ? 'active' : ''; ?>"><i class="fas fa-clipboard-list"></i> <span>Survey (F.R.858)</span></a></li>

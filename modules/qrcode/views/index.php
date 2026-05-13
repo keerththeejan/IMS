@@ -450,7 +450,7 @@ async function scanManualQR() {
     }
 
     try {
-        const asset = await requestApi('scan', 'POST', { qr_value: qrValue });
+        const asset = await requestApi('scan', 'POST', { qr_value: qrValue, csrf_token: csrfToken });
         document.getElementById('assetDetails').innerHTML = `
             <p><strong>Asset ID:</strong> ${asset.asset_id}</p>
             <p><strong>Item Name:</strong> ${asset.item_name}</p>

@@ -143,7 +143,8 @@ class QRCodeGenerator {
         try {
             $encodedValue = rawurlencode($encodedData);
             $size = min(1000, max(200, (int)QR_SIZE * 2));
-            $qrUrl = 'https://api.qrserver.com/v1/create-qr-code/?size=' . $size . 'x' . $size . '&ecc=' . rawurlencode((string)QR_ERROR_CORRECTION) . '&data=' . $encodedValue;
+            $ecc = strlen($encodedData) > 160 ? 'L' : (string)QR_ERROR_CORRECTION;
+            $qrUrl = 'https://api.qrserver.com/v1/create-qr-code/?size=' . $size . 'x' . $size . '&ecc=' . rawurlencode($ecc) . '&data=' . $encodedValue;
 
             $ctx = stream_context_create(['http' => ['timeout' => 25]]);
             $imageData = @file_get_contents($qrUrl, false, $ctx);

@@ -118,12 +118,12 @@ CREATE TABLE assets (
     id INT PRIMARY KEY AUTO_INCREMENT,
     asset_id VARCHAR(50) UNIQUE NOT NULL,
     qr_code_id VARCHAR(100) UNIQUE,
-    barcode VARCHAR(100) UNIQUE,
     item_name VARCHAR(255) NOT NULL,
     category_id INT NOT NULL,
     brand VARCHAR(100),
     model VARCHAR(100),
     serial_number VARCHAR(100) UNIQUE,
+    barcode_value VARCHAR(100) UNIQUE,
     quantity INT DEFAULT 1,
     condition ENUM('new', 'good', 'fair', 'damaged', 'missing') DEFAULT 'good',
     status ENUM('active', 'in_use', 'damaged', 'missing', 'repair', 'disposed', 'surplus', 'deficiency') DEFAULT 'active',
@@ -191,6 +191,38 @@ CREATE TABLE qr_scan_history (
     INDEX idx_scanned_by (scanned_by),
     INDEX idx_timestamp (scan_timestamp),
     FOREIGN KEY (qr_code_id) REFERENCES qr_codes(id) ON DELETE CASCADE,
+    FOREIGN KEY (asset_id) REFERENCES assets(id) ON DELETE CASCADE,
+    FOREIGN KEY (scanned_by) REFERENCES users(id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- =====================================================
+-- 8b. BARCODE LABELS & SCAN LOGS (tracking)
+-- =====================================================
+CREATE TABLE barcode_labels (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    asset_id INT NOT NULL,
+    symbology VARCHAR(20) NOT NULL DEFAULT 'CODE128',
+    barcode_value VARCHAR(255) NOT NULL,
+    image_path VARCHAR(500) NULL,
+    created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    created_by INT NULL,
+    INDEX idx_barcode_asset (asset_id),
+    FOREIGN KEY (asset_id) REFERENCES assets(id) ON DELETE CASCADE,
+    FOREIGN KEY (created_by) REFERENCES users(id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE scan_logs (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    asset_id INT NOT NULL,
+    scan_type ENUM('qr','barcode','manual','url','unknown') NOT NULL DEFAULT 'unknown',
+    scanned_by INT NULL,
+    device_type VARCHAR(50) NULL,
+    ip_address VARCHAR(45) NULL,
+    user_agent VARCHAR(512) NULL,
+    raw_input VARCHAR(2000) NULL,
+    scanned_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    INDEX idx_scan_logs_asset (asset_id),
+    INDEX idx_scan_logs_time (scanned_at),
     FOREIGN KEY (asset_id) REFERENCES assets(id) ON DELETE CASCADE,
     FOREIGN KEY (scanned_by) REFERENCES users(id) ON DELETE SET NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

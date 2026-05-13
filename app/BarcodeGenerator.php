@@ -32,13 +32,17 @@ class BarcodeGenerator
             return ['success' => false, 'message' => 'Failed to generate barcode image'];
         }
 
-        $this->db->insert('barcode_labels', [
-            'asset_id' => $assetPk,
-            'symbology' => 'CODE128',
-            'barcode_value' => $value,
-            'image_path' => $relPath,
-            'created_by' => Session::getUser()['id'] ?? null,
-        ]);
+        try {
+            $this->db->insert('barcode_labels', [
+                'asset_id' => $assetPk,
+                'symbology' => 'CODE128',
+                'barcode_value' => $value,
+                'image_path' => $relPath,
+                'created_by' => Session::getUser()['id'] ?? null,
+            ]);
+        } catch (Throwable $e) {
+            Logger::error('barcode_labels insert skipped', ['error' => $e->getMessage()]);
+        }
 
         return ['success' => true, 'path' => $relPath, 'value' => $value];
     }

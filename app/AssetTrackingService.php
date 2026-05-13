@@ -213,42 +213,55 @@ class AssetTrackingService
 
     public function getScanAnalyticsSummary(): array
     {
-        $today = date('Y-m-d');
-        $scansToday = (int)$this->db->fetchColumn(
-            'SELECT COUNT(*) FROM scan_logs WHERE DATE(scanned_at) = ?',
-            [$today]
-        );
-        $top = $this->db->fetchAll(
-            'SELECT a.asset_id, a.item_name, COUNT(sl.id) AS scan_count
-             FROM scan_logs sl
-             INNER JOIN assets a ON a.id = sl.asset_id
-             WHERE a.is_active = 1
-             GROUP BY sl.asset_id, a.asset_id, a.item_name
-             ORDER BY scan_count DESC
-             LIMIT 10'
-        );
-        $byType = $this->db->fetchAll(
-            'SELECT scan_type, COUNT(*) AS c FROM scan_logs GROUP BY scan_type'
-        );
-        return [
-            'scans_today' => $scansToday,
-            'top_assets' => $top,
-            'by_type' => $byType,
-        ];
+        try {
+            $today = date('Y-m-d');
+            $scansToday = (int)$this->db->fetchColumn(
+                'SELECT COUNT(*) FROM scan_logs WHERE DATE(scanned_at) = ?',
+                [$today]
+            );
+            $top = $this->db->fetchAll(
+                'SELECT a.id AS asset_pk, a.asset_id, a.item_name, COUNT(sl.id) AS scan_count
+                 FROM scan_logs sl
+                 INNER JOIN assets a ON a.id = sl.asset_id
+                 WHERE a.is_active = 1
+                 GROUP BY a.id, a.asset_id, a.item_name
+                 ORDER BY scan_count DESC
+                 LIMIT 10'
+            );
+            $byType = $this->db->fetchAll(
+                'SELECT scan_type, COUNT(*) AS c FROM scan_logs GROUP BY scan_type'
+            );
+            return [
+                'scans_today' => $scansToday,
+                'top_assets' => $top,
+                'by_type' => $byType,
+            ];
+        } catch (Throwable $e) {
+            Logger::error('scan analytics failed', ['error' => $e->getMessage()]);
+            return [
+                'scans_today' => 0,
+                'top_assets' => [],
+                'by_type' => [],
+            ];
+        }
     }
 
     public function getWarrantySoon(int $withinDays = 30): array
     {
-        $d = date('Y-m-d', strtotime('+' . $withinDays . ' days'));
-        return $this->db->fetchAll(
-            'SELECT id, asset_id, item_name, warranty_date
-             FROM assets
-             WHERE is_active = 1 AND warranty_date IS NOT NULL AND warranty_date != \'0000-00-00\'
-               AND warranty_date <= ?
-             ORDER BY warranty_date ASC
-             LIMIT 25',
-            [$d]
-        );
+        try {
+            $d = date('Y-m-d', strtotime('+' . $withinDays . ' days'));
+            return $this->db->fetchAll(
+                'SELECT id, asset_id, item_name, warranty_date
+                 FROM assets
+                 WHERE is_active = 1 AND warranty_date IS NOT NULL AND warranty_date != \'0000-00-00\'
+                   AND warranty_date <= ?
+                 ORDER BY warranty_date ASC
+                 LIMIT 25',
+                [$d]
+            );
+        } catch (Throwable $e) {
+            return [];
+        }
     }
 
     private function loadAssetForPayload(int $assetPk): ?array

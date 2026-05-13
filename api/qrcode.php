@@ -78,22 +78,58 @@ switch ($action) {
         break;
 
     case 'scan':
-        $qrValue = trim((string)($_POST['qr_value'] ?? ''));
-        if ($qrValue === '') {
+        if (!Session::verifyCSRFToken($_POST['csrf_token'] ?? '')) {
+            Response::error('Invalid CSRF token', null, 400);
+        }
+        $raw = trim((string)($_POST['qr_value'] ?? $_POST['raw'] ?? ''));
+        if ($raw === '') {
             Response::error('QR value is required', null, 422);
         }
-        $row = $db->fetchOne(
-            "SELECT qc.id AS qr_id, qc.asset_id AS asset_pk, a.*
-             FROM qr_codes qc
-             JOIN assets a ON a.id = qc.asset_id
-             WHERE qc.qr_code_value = ?",
-            [$qrValue]
-        );
-        if (!$row) {
-            Response::error('QR code not found', null, 404);
+        $svc = new AssetTrackingService();
+        $device = trim((string)($_POST['device_type'] ?? 'web'));
+        $res = $svc->resolveAndLog($raw, 'qr', $device);
+        if (!$res['success']) {
+            Response::error($res['message'] ?? 'Not found', null, 404);
         }
-        $qr->recordScan((int)$row['qr_id'], (int)$row['asset_pk']);
-        Response::success('Asset found', $row);
+        Response::success('Asset found', $res['data']['asset'] ?? $res['data']);
+        break;
+
+    case 'regenerate_qr_image':
+        if (!Session::verifyCSRFToken($_POST['csrf_token'] ?? '')) {
+            Response::error('Invalid CSRF token', null, 400);
+        }
+        if (!$auth->hasPermission('qrcode.generate')) {
+            Response::error('Permission denied', null, 403);
+        }
+        $assetPk = (int)($_POST['asset_id'] ?? 0);
+        if ($assetPk <= 0) {
+            Response::error('Invalid asset id', null, 422);
+        }
+        $qrLib = new QRCodeGenerator();
+        $out = $qrLib->regeneratePayloadImage($assetPk);
+        if (!$out['success']) {
+            Response::error($out['message'] ?? 'Failed', null, 422);
+        }
+        Response::success('QR image refreshed', $out);
+        break;
+
+    case 'barcode_generate':
+        if (!Session::verifyCSRFToken($_POST['csrf_token'] ?? '')) {
+            Response::error('Invalid CSRF token', null, 400);
+        }
+        if (!$auth->hasPermission('qrcode.generate')) {
+            Response::error('Permission denied', null, 403);
+        }
+        $assetPk = (int)($_POST['asset_id'] ?? 0);
+        if ($assetPk <= 0) {
+            Response::error('Invalid asset id', null, 422);
+        }
+        $bg = new BarcodeGenerator();
+        $out = $bg->ensureForAsset($assetPk);
+        if (!$out['success']) {
+            Response::error($out['message'] ?? 'Failed', null, 500);
+        }
+        Response::success('Barcode generated', $out);
         break;
 
     case 'sticker':
