@@ -1,0 +1,18 @@
+Options -Indexes
+DirectoryIndex index.php index.html
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /ict/
+
+    # Route module URLs first (prevents clash with physical /assets directory)
+    RewriteRule ^(dashboard|auth|categories|survey|reports|qrcode|assets|locations|movements|users|settings|api)(/[A-Za-z0-9_-]+){0,4}/?$ index.php [L,QSA]
+
+    # Route all non-file/non-directory requests through front controller
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^ index.php [L,QSA]
+</IfModule>
+
+php_flag display_errors on
+php_value error_reporting 32767

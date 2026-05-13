@@ -1,0 +1,252 @@
+[2026-05-12 15:36:14] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-12 15:36:14] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-12 15:36:14] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-12 15:36:14] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-12 15:36:14] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-12 15:36:14] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-12 15:36:14] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-12 15:36:14] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-12 15:36:14] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-12 15:36:14] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-12 15:36:14] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-12 15:36:14] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-12 15:36:14] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:26:46] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:26:46] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:26:46] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:26:46] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:26:46] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:26:46] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:26:46] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:26:46] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:26:46] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:26:46] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:26:46] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:26:46] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:26:46] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:26:46] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:26:46] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:26:46] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:26:46] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:26:46] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:26:46] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:26:46] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:26:46] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:26:46] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:26:46] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:26:46] SQL Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'condition, status, department, assigned_person, remarks, asset_value, current_va' at line 1
+SQL: INSERT INTO assets (asset_id, item_name, category_id, brand, model, serial_number, quantity, condition, status, department, assigned_person, remarks, asset_value, current_value, created_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:40] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:40] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:40] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:40] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:40] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:40] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:40] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:40] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:40] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:40] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:40] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
+[2026-05-13 09:28:41] SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'assets.serial_number'
+SQL: INSERT INTO `assets` (`asset_id`, `item_name`, `category_id`, `brand`, `model`, `serial_number`, `quantity`, `condition`, `status`, `department`, `assigned_person`, `remarks`, `asset_value`, `current_value`, `created_by`, `created_at`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+
